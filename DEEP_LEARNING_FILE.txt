@@ -1,0 +1,48 @@
+import tensorflow import keras 
+import tensorflow.keras import layers 
+ 
+To create a Deep learning model
+model = keras.Sequential([layers.Dense(units = 1, input_shape = [11])
+
+w, b = model.weights 
+print(f"\n Weight {w} and Bias {b}")
+
+Activation function is a function we apply to each layer's output. E.g rectifier function. max(0, x)
+
+# A standard Deep Learning Model 
+MODEl = keras.Sequential([
+layer.Dense(untis = 4, activation = "relu"input_shape = [2]),
+layer.Dense(units = 3, activation = "relu"),
+layer.Dense(units = 1),
+])
+
+loss function: To measure the accurate of a model 
+Optimizer: It tells the network how to change its weights.
+batch: A sample of training data set 
+epoch: a complete round of training Datasets.
+learning_rate: The shift of the line from the inital prediction closer to the sample batch
+
+FOR CLASSIFICATION PROBLEM IN DEEP LEARNING.
+Metrics: Accruacy, Cross-Entropy.
+We use the cross entropy to measure the distance from one probability distribution to another.
+>> Formulation of a model: we use binary_crossentropy on complie on the Loss parameter. 
+
+>> Accuracy metrics: we use binary_accuracy on the complie on Metric Parameter.
+
+>> Sigmoid Activiation is used in Classification with a threshold stating that if below 0.5 then 0  and 0.5 and greater, the Label is 1. It is added to the last Dense layers as a activiation.
+
+>>Data+
+>> Data lake: This is a large store that contain unrefined data with unrefined purpose. This is usedby Data Scientists.
+
+>> Data Warehouse: This is a Large store of refined data with refined purpose. This is used by Data Engineers and Data Administrators. 
+
+>> Data mart: This is a store house that contains refined data for a single Purpose. 
+
+>> Schema Concepts
+>> Snowlake: This concept deals with the used for table keys connecting to branch dimension tables and branch dimension tables connecting to sub-dimension tables 
+
+>> Star Schema: This concept deal with a table key connecting to a branch dimension tables. 
+
+>> Unstructed Flieds 
+>> Undefined Fields: these are Text, Audio, video
+>> Machine Data: Automated Logs and Non-relational
